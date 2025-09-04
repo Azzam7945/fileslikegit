@@ -1,0 +1,99 @@
+[2025-01-22 06:26:29] local.ERROR: Failed to check the user: You do not have permission to show 'user operations'.  
+[2025-01-22 06:27:39] local.ERROR: Failed to check the user: You do not have permission to show 'user operations'.  
+[2025-01-22 06:29:26] local.ERROR: Failed to check the user: You do not have permission to show 'user operations'.  
+[2025-01-22 06:29:31] local.ERROR: Failed to check the user: You do not have permission to show 'user operations'.  
+[2025-01-22 06:34:52] local.ERROR: Failed to check in files:  {"file_id":[1],"error_message":"The file'storage/groups/1/1737527100_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 09:27:59] local.ERROR: Failed to check in files:  {"file_id":[1],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 09:28:58] local.ERROR: Failed to check out file: The uploaded file must have the same extension as the original file (pdf).  
+[2025-01-22 09:35:54] local.ERROR: Failed to check the user: You do not have permission to show 'user operations'.  
+[2025-01-22 09:47:58] local.ERROR: Failed to check the user: You do not have permission to show 'user operations'.  
+[2025-01-22 09:48:31] local.ERROR: Failed to check the user: Undefined variable $groupId  
+[2025-01-22 09:57:25] local.ERROR: Failed to check the user: User does not have the required role in the group.  
+[2025-01-22 09:58:17] local.ERROR: Failed to check the user: User does not have the required role in the group.  
+[2025-01-22 09:59:30] local.ERROR: Failed to check the user: User does not have the required role in the group.  
+[2025-01-22 10:00:01] local.ERROR: Failed to check the user: User does not have the required role in the group.  
+[2025-01-22 10:00:29] local.ERROR: Failed to check the user: User does not have the required role in the group.  
+[2025-01-22 10:02:23] local.ERROR: Failed to check the user: You do not have permission to show 'user operations'.  
+[2025-01-22 10:05:35] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:36] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:37] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:38] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:39] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:40] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:41] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:42] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:05:43] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:07] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:08] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:09] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:10] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:11] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:12] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:13] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:14] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:15] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:17] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:06:18] local.ERROR: Failed to check in files:  {"file_id":["1"],"error_message":"The file'storage/groups/1/1737538051_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:18:15] local.ERROR: Failed to check in files:  {"file_id":[1],"error_message":"This file is already reserved by another user."} 
+[2025-01-22 10:18:32] local.ERROR: Failed to check in files:  {"file_id":[1],"error_message":"This file is already reserved by another user."} 
+[2025-01-22 10:27:04] local.ERROR: Failed to check in files:  {"file_id":[2],"error_message":"The file'storage/groups/1/1737523024_Document_(2).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:27:38] local.ERROR: Failed to check in files:  {"file_id":[2],"error_message":"Original file not found."} 
+[2025-01-22 10:45:52] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:52] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:52] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:53] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:53] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:54] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:54] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:55] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:55] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:55] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:56] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:56] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:57] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:57] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:58] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:58] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:58] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:59] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:59] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:45:59] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:00] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:00] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:01] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:01] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:01] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:02] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:02] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:03] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:03] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:03] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:04] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:04] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:05] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:05] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:05] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:06] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:06] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:06] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:07] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:07] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:08] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:08] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:08] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:09] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:09] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:10] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:10] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:11] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:11] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:11] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:12] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:12] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:12] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:13] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:13] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:14] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:14] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:14] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
+[2025-01-22 10:46:15] local.ERROR: Failed to check in files:  {"file_id":["3"],"error_message":"The file'storage/groups/1/1737542614_4-_استمارة_1_لمشروع_التخرج_(ملحق_E).pdf' is not free and cannot be checked in."} 
